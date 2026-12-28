@@ -8,7 +8,7 @@ def unlock_date():
     location = "Németország -> Minecraft Mozi"
     distance_km = 950  # irreleváns, ha van WebDisplays
 
-    # TODO: illeszd össze a részeket a végleges jegyhez!
+    # TODO:
     part_1 = "https://drive.google.com/"
     part_2 = "drive/folders/"
     part_3 = "1AboYw885c-XJ2twm3MrtrQ2LSmegsONH?usp=sharing"
